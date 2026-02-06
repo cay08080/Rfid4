@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of Copy of RFID Industrial Pro",
+  "description": "A high-performance industrial dashboard and scanner interface for UHF RFID bundle management, designed to replace traditional collectors with smartphone+Bluetooth setups.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
